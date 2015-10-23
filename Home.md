@@ -1,5 +1,5 @@
 # Domain models
 
 ### Task
-* startDate
-* endDate
+startDate
+endDate
