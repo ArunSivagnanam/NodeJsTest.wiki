@@ -1,7 +1,5 @@
-Welcome to the NodeJsTest wiki!
+# Domain models
 
-Domain Models
-
-# Task
+### Task
 * startDate
 * endDate
